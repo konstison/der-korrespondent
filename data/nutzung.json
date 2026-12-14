@@ -295,5 +295,20 @@
       }
     ],
     "summe_usd": 0.0
+  },
+  {
+    "datum": "2026-12-14",
+    "modelle": [
+      {
+        "tarif": "frei",
+        "modell": "gemini-3.8-flash",
+        "anfragen": 12,
+        "eingabe": 62760,
+        "ausgabe": 37268,
+        "thinking": 28235,
+        "kosten_usd": 0.0
+      }
+    ],
+    "summe_usd": 0.0
   }
 ]
