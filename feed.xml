@@ -6,7 +6,40 @@
     <atom:link href="https://konstison.github.io/der-korrespondent/feed.xml" rel="self" type="application/rss+xml"/>
     <description>KI-erstellte, automatisch faktengeprüfte Essays zur Lage der Gegenwart – historisch geerdet, europäisch gedacht.</description>
     <language>de-de</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:15:42 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:59:42 +0100</lastBuildDate>
+    <item>
+      <title>Die wehrhafte Republik: Wie Bund und Länder ihre Institutionen gegen Unterwanderung rüsten</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-15/die-wehrhafte-republik.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-15/die-wehrhafte-republik.html</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Deutschland</category>
+      <description>Angesichts politischer Polarisierung verabschiedet sich die Bundesrepublik von der Annahme einer stets reibungslos funktionierenden Gutgläubigkeit ihrer Institutionen. Der Gesetzgeber reagiert auf allen staatlichen Ebenen mit juristischen und sicherheitspolitischen Härtungen, deren Ausgestaltung freilich die feine Grenze zwischen legitimer Selbstbehauptung und übergriffiger Absicherung austarieren muss.</description>
+    </item>
+    <item>
+      <title>Der Notruf von Miami: Wie die Angst vor der KI-Kernschmelze den G20-Gipfel überrollt</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-15/der-notruf-von-miami.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-15/der-notruf-von-miami.html</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Weltpolitik</category>
+      <description>Während die Weltwirtschaft ohnehin unter realen Kriegen und neuen Zollschranken ächzt, bricht in Florida eine fundamentale Kontroverse über die Regulierung algorithmischer Macht auf. Der Schock über das Tempo technologischer Risiken zwingt die Staatengemeinschaft zu einer Debatte, deren Dringlichkeit mit historischen Wendepunkten verglichen wird, während der amerikanische Gastgeber weiterhin auf radikale Deregulierung setzt.</description>
+      <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Madina_Abaeva%2C_Delegate_of_the_Russian_Federation%2C_at_G20_Startup20_Summit_2023.jpg/1280px-Madina_Abaeva%2C_Delegate_of_the_Russian_Federation%2C_at_G20_Startup20_Summit_2023.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Die Waffenruhe der Erschöpften: Warum Moskau und Kiew die Feiertagspause offiziell besiegeln</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-15/die-waffenruhe-der-erschoepften.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-15/die-waffenruhe-der-erschoepften.html</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Sicherheit &amp; Verteidigung</category>
+      <description>Die nun von beiden Kriegsparteien formal bestätigten Feiertagspausen entspringen keinem plötzlichen Willen zur Versöhnung, sondern der beiderseitigen Erschöpfung und dem Drang, Washingtons diplomatischer Initiative zu entsprechen. Während Kiew darin das Fundament für echte Friedensverhandlungen sucht, nutzt Moskau das bürokratisch verordnete Schweigen der Waffen vor allem als taktisches Entlastungsventil ohne strategische Kehrtwende.</description>
+    </item>
+    <item>
+      <title>Der Sturm auf den Äther: Wie AfD und BSW in Magdeburg das Fundament des Rundfunks schleifen</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-15/der-sturm-auf-den-aether.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-15/der-sturm-auf-den-aether.html</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Feuilleton &amp; Gesellschaft</category>
+      <description>Der Magdeburger Vorstoß zur Aufkündigung der Rundfunkverträge markiert eine Zäsur, weil er medienpolitische Kritik in ein Instrument staatspolitischer Destabilisierung verwandelt. Im Zusammenspiel von AfD und BSW wird der öffentlich-rechtliche Äther zur Verhandlungsmasse einer grundlegenden Systemkorrektur.</description>
+    </item>
     <item>
       <title>Verhärtete Fronten im Mietrecht: Der Expertenbericht vertieft die Kluft zwischen Mieterschutz und Bauanreizen</title>
       <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-14/verhaertete-fronten-im-mietrecht.html</link>
@@ -318,40 +351,6 @@
       <category>Technologie &amp; Digitales</category>
       <description>Der juristische Feldzug der New York Times gegen Grok offenbart das fundamentale Paradoxon der generativen Technologie: Sie beansprucht menschliche Geistesarbeit als herrenloses Rohmaterial, um daraus Werkzeuge zu schmieden, die ihre eigenen Quellen wirtschaftlich erdrosseln. Wenn das Urheberrecht vor den Verheißungen der Rechenzentren kapituliert, verliert der Journalismus seine materielle Basis – und die digitale Öffentlichkeit ihre verlässlichste Substanz.</description>
       <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Artificial_Intelligence_%26_AI_%26_Machine_Learning.jpg/1280px-Artificial_Intelligence_%26_AI_%26_Machine_Learning.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Das ungebetene Zitat</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-09/das-ungebetene-zitat.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-09/das-ungebetene-zitat.html</guid>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Die Glosse</category>
-      <description>Über die seltsame Großzügigkeit, mit fremden Sätzen Weltmächte zu begründen.</description>
-    </item>
-    <item>
-      <title>Die Grenzen des Scheins: Wenn die Wirklichkeit die Regie übernimmt</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-06/die-grenzen-des-scheins.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-06/die-grenzen-des-scheins.html</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Die Woche</category>
-      <description>Hinter den Kulissen globaler Institutionen und technologischer Heilsversprechen bricht die materielle Realität mit Wucht hervor. Wo politische Inszenierung, Subventionsprogramme und militärische Präsenz lange Zeit Kontrolle vorgaukelten, zwingen kühle Fakten zu schmerzhaften Kurskorrekturen.</description>
-    </item>
-    <item>
-      <title>Zerreißprobe in Magdeburg: Die sachsen-anhaltische CDU vor dem Tabubruch</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-06/zerreissprobe-in-magdeburg.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-06/zerreissprobe-in-magdeburg.html</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Deutschland</category>
-      <description>Die bevorstehende Wahl des Ministerpräsidenten in Magdeburg offenbart, dass formale Unvereinbarkeitsbeschlüsse ihre bindende Kraft verlieren, wenn parteiinterne Gräben und der Reiz des Tabubruchs zusammenfallen. Damit verlagert sich die politische Statik der Bundesrepublik von Grundsatzbeschlüssen hin zur unberechenbaren Dynamik geheimer Abstimmungen.</description>
-      <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2019-09-27_17-45_G90T3345_AL_Commons_Landtag.jpg/1280px-2019-09-27_17-45_G90T3345_AL_Commons_Landtag.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Schachzug am Golf: Wie der Sudan-Krieg die Wahl an der UN-Spitze blockiert</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-06/schachzug-am-golf.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-06/schachzug-am-golf.html</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Weltpolitik</category>
-      <description>Der Machtkampf um die Nachfolge von António Guterres offenbart die unauflösbare Verflechtung von multilateralem Prestige und regionaler Geopolitik. Abu Dhabis diplomatischer Rückzug aus der Sudan-Allianz soll den Weg für Lana Nusseibeh freimachen, entlarvt jedoch vor allem das fragile Gerüst der Vereinten Nationen.</description>
-      <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
