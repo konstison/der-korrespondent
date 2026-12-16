@@ -333,9 +333,9 @@
         "tarif": "frei",
         "modell": "gemini-3.8-flash",
         "anfragen": 12,
-        "eingabe": 56355,
-        "ausgabe": 34431,
-        "thinking": 19980,
+        "eingabe": 56987,
+        "ausgabe": 37244,
+        "thinking": 26807,
         "kosten_usd": 0.0
       }
     ],
