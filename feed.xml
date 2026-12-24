@@ -6,7 +6,40 @@
     <atom:link href="https://konstison.github.io/der-korrespondent/feed.xml" rel="self" type="application/rss+xml"/>
     <description>KI-erstellte, automatisch faktengeprüfte Essays zur Lage der Gegenwart – historisch geerdet, europäisch gedacht.</description>
     <language>de-de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:26:36 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:14:07 +0100</lastBuildDate>
+    <item>
+      <title>Die brüchige Feiertagsruhe: Moskaus Kalkül, Kiews Skepsis und die Grenzen privater Kriegstechnologie</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-24/die-bruechige-feiertagsruhe.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-24/die-bruechige-feiertagsruhe.html</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Sicherheit &amp; Verteidigung</category>
+      <description>Die von Washington vermittelten Feiertagspausen zwischen Moskau und Kiew erweisen sich nicht als Auftakt zur Entspannung, sondern als bürokratisch orchestriertes Manöver beiderseits der Frontlinie. Zugleich zeigt die Drosselung des Starlink-Netzes durch SpaceX, wie schutzlos moderne Armeen den Launen privater Technologie-Monopole ausgeliefert sind.</description>
+    </item>
+    <item>
+      <title>Die Rückkehr des Verdrängten: Masernausbrüche zwischen Impfpflicht und neuer Skepsis</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-24/die-rueckkehr-des-verdraengten.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-24/die-rueckkehr-des-verdraengten.html</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Wissenschaft &amp; Medizin</category>
+      <description>Die Wiederkehr der Masern ist kein biologisches Rätsel, sondern das sichtbare Symptom einer schleichenden gesellschaftlichen Amnesie. Wo das kollektive Gedächtnis an schwere Krankheitsverläufe schwindet, verdrängt individuelle Rechthaberei das Prinzip epidemiologischer Vernunft.</description>
+      <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/US_Navy_050518-N-1485H-006_Hospitalman_Jessica_Mayer_of_Mariss%2C_Ill.%2C_preps_a_syringe_filled_with_measles%2C_mumps_and_rubella_vaccination_before_injecting_a_local_woman_the_local_village_of_Potts_Dam.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Der letzte Moralist: Zum Tod von Clint Eastwood</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-24/der-letzte-moralist.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-24/der-letzte-moralist.html</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Feuilleton &amp; Gesellschaft</category>
+      <description>Clint Eastwood verkörperte über acht Jahrzehnte die moralischen Brüche der Vereinigten Staaten, indem er den Mythos des einsamen Helden erst radikalisierte und schließlich selbst demontierte. Sein Spätwerk hinterlässt eine Schule der filmischen Nüchternheit, die im heutigen Hollywood ohne Nachfolger bleibt.</description>
+    </item>
+    <item>
+      <title>Die Kunst des Schweigens</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-24/die-kunst-des-schweigens.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-24/die-kunst-des-schweigens.html</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Die Glosse</category>
+      <description>Warum der Abschied von Clint Eastwood vor allem eine Mahnung an unsere Geschwätzigkeit ist.</description>
+    </item>
     <item>
       <title>Der Föderalismus auf der Bremse: Der Konflikt um das AfD-Verbot nach dem Bundesratsvotum</title>
       <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-20/der-foederalismus-auf-der-bremse.html</link>
@@ -309,41 +342,6 @@
       <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
       <category>Die Woche</category>
       <description>Die vergangenen Tage markieren das abrupte Ende jener politischen und ökonomischen Fiktionen, die westliche Gesellschaften jahrelang als beruhigende Schutzschilde vor sich hertrugen. Ob in den Rissen der Parteiendemokratie, den taktischen Nebelkerzen transatlantischer Kriegsrhetorik oder den schlichten Leistungsgrenzen überhitzter Stromnetze: Überall fordert die materielle Wirklichkeit ihre Rechte gegen das bloße Verwalten ein.</description>
-    </item>
-    <item>
-      <title>Die Straße antwortet: Massenproteste gegen Magdeburg und der neue Druck auf ein Verbotsverfahren</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-13/die-strasse-antwortet.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-13/die-strasse-antwortet.html</guid>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Deutschland</category>
-      <description>Der bundesweite Protest gegen die neue Landesregierung in Magdeburg markiert das Ende einer Phase lähmender Routine und verlagert den Konflikt von den Parlamenten auf die Straße. Mit der wachsenden Forderung nach einem Karlsruher Verbotsverfahren offenbart die Republik jedoch zugleich ihr zentrales Dilemma zwischen juristischer Notbremse und politischer Ratlosigkeit.</description>
-      <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ukraine_solidarity_protest_Berlin_Pariser_Platz_with_lighted_Brandenburg_Gate_2022-02-24_24.jpg/1280px-Ukraine_solidarity_protest_Berlin_Pariser_Platz_with_lighted_Brandenburg_Gate_2022-02-24_24.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Gipfeldiplomatie nach Gutsherrenart: Trumps G20-Schachzug mit Putin und die Isolation Kiews</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-13/gipfeldiplomatie-nach-gutsherrenart.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-13/gipfeldiplomatie-nach-gutsherrenart.html</guid>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Weltpolitik</category>
-      <description>Donald Trumps G20-Gipfel vollzieht eine Zäsur: Völkerrechtliche Normen weichen einer imperialen Schiedsgerichtsbarkeit, die Konflikte über die Köpfe kleinerer Staaten hinweg verhandelt. Indem Washington Moskau virtuell an den Tisch holt und Kiew unter formalen Vorwänden verbannt, wird Diplomatie auf ein reines Verhandlungsgeschäft unter Großmächten reduziert.</description>
-      <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Madina_Abaeva%2C_Delegate_of_the_Russian_Federation%2C_at_G20_Startup20_Summit_2023.jpg/1280px-Madina_Abaeva%2C_Delegate_of_the_Russian_Federation%2C_at_G20_Startup20_Summit_2023.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Detonationen im Rüstungsherzen: Das Unglück von Barič und das Raunen der Geopolitik</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-13/detonationen-im-ruestungsherzen.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-13/detonationen-im-ruestungsherzen.html</guid>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Sicherheit &amp; Verteidigung</category>
-      <description>Die verheerende Detonationsserie im serbischen Rüstungswerk Prva Iskra legt die extreme Verwundbarkeit einer traditionellen Schlüsselindustrie schonungslos offen. Im nervösen Klima des europäischen Krieges wird aus einem Industrieunglück unweigerlich ein geopolitisches Menetekel, das Belgrads prekäre Balancepolitik auf eine harte Zerreißprobe stellt.</description>
-    </item>
-    <item>
-      <title>Der Fahrplan des Mangels: Warum der Schienenverkehr trotz Rekordsanierung ins Schlingern gerät</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-13/der-fahrplan-des-mangels.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-13/der-fahrplan-des-mangels.html</guid>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Wirtschaft</category>
-      <description>Die Gleichzeitigkeit von verkehrspolitischer Expansion und baustellenbedingter Lähmung führt das System Schiene in ein strukturelles Paradoxon. Solange Sanierungsprojekte den Fahrbetrieb strangulieren und die Fläche zugunsten prestigeseliger Trassen ausgedünnt wird, beschleunigt der Fahrplan vor allem die Ernüchterung der Reisenden.</description>
-      <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/ICE_797_und_S3_am_Hauptbahnhof_Berlin.jpg/1280px-ICE_797_und_S3_am_Hauptbahnhof_Berlin.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

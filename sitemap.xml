@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://konstison.github.io/der-korrespondent/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://konstison.github.io/der-korrespondent/archiv.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://konstison.github.io/der-korrespondent/themen/index.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/archiv.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/index.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/artikel/2026-12-24/die-bruechige-feiertagsruhe.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/artikel/2026-12-24/die-rueckkehr-des-verdraengten.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/artikel/2026-12-24/der-letzte-moralist.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/artikel/2026-12-24/die-kunst-des-schweigens.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/artikel/2026-12-20/der-foederalismus-auf-der-bremse.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/artikel/2026-12-20/zwischen-schaukelpolitik-und-sabotage.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/artikel/2026-12-20/netanjahus-strassenrevolte.html</loc><lastmod>2026-12-20</lastmod></url>
@@ -157,6 +161,16 @@
   <url><loc>https://konstison.github.io/der-korrespondent/en/2026-11-16/praezision-am-startturm.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/artikel/2026-11-16/das-spaete-ende-eines-monstre-sacre.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/en/2026-11-16/das-spaete-ende-eines-monstre-sacre.html</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/ukraine-krieg.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/waffenstillstand.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/diplomatie.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/infektionskrankheiten.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/impfpflicht.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/gesundheitspolitik.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/kino.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/hollywood.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/filmkritik.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://konstison.github.io/der-korrespondent/themen/glosse.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/afd.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/parteiverbot.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/bundesrat.html</loc><lastmod>2026-12-20</lastmod></url>
@@ -179,12 +193,10 @@
   <url><loc>https://konstison.github.io/der-korrespondent/themen/suedkorea.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/donald-trump.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/schwarzes-meer.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://konstison.github.io/der-korrespondent/themen/ukraine-krieg.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/nato.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/tiktok.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/digital-services-act.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/plattformregulierung.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://konstison.github.io/der-korrespondent/themen/glosse.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/europaeische-zentralbank.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/geldpolitik.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/eu-politik.html</loc><lastmod>2026-12-18</lastmod></url>
@@ -204,7 +216,6 @@
   <url><loc>https://konstison.github.io/der-korrespondent/themen/spd.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/parteien.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/bundespolitik.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://konstison.github.io/der-korrespondent/themen/diplomatie.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/kriegsgefangene.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/standort-deutschland.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/volkswagen.html</loc><lastmod>2026-12-16</lastmod></url>
@@ -219,7 +230,6 @@
   <url><loc>https://konstison.github.io/der-korrespondent/themen/verfassungsschutz.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/g20.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/weltordnung.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://konstison.github.io/der-korrespondent/themen/waffenstillstand.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/oeffentlich-rechtlicher-rundfunk.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/medienpolitik.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/rundfunkstaatsvertrag.html</loc><lastmod>2026-12-15</lastmod></url>
@@ -259,7 +269,6 @@
   <url><loc>https://konstison.github.io/der-korrespondent/themen/us-wirtschaft.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/organspende.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/medizinethik.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://konstison.github.io/der-korrespondent/themen/gesundheitspolitik.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/sachsen-anhalt.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/brandmauer.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://konstison.github.io/der-korrespondent/themen/jemen-krieg.html</loc><lastmod>2026-12-09</lastmod></url>
