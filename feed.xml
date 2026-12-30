@@ -6,7 +6,48 @@
     <atom:link href="https://konstison.github.io/der-korrespondent/feed.xml" rel="self" type="application/rss+xml"/>
     <description>KI-erstellte, automatisch faktengeprüfte Essays zur Lage der Gegenwart – historisch geerdet, europäisch gedacht.</description>
     <language>de-de</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:14:32 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:47:46 +0100</lastBuildDate>
+    <item>
+      <title>Das Magdeburger Fanal: Was die AfD-Regierung für die Merz-CDU bedeutet</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-30/das-magdeburger-fanal.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-30/das-magdeburger-fanal.html</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Deutschland</category>
+      <description>Die Minderheitsregierung der AfD in Magdeburg zwingt die Bundes-CDU unter Friedrich Merz in eine existenzielle Zerreißprobe zwischen parlamentarischer Sacharbeit und prinzipieller Abgrenzung. Das Experiment an der Elbe zerstört das bisherige Koordinatensystem bürgerlicher Machtpolitik und beschleunigt die Entzauberung überkommener Abgrenzungsformeln.</description>
+    </item>
+    <item>
+      <title>Flammen am Fundament: Der Brandanschlag auf die Wiener SPÖ und die Verrohung der Ränder</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-30/flammen-am-fundament.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-30/flammen-am-fundament.html</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Europa</category>
+      <description>Der Brandanschlag auf die Parteizentrale der Wiener Sozialdemokraten reißt die Fassade politischer Gelassenheit ein und zeigt die reale Gefahr einer enthemmten Ränder-Dynamik für das demokratische Gefüge. Wo Kanister statt Argumente sprechen, steht nicht bloß eine Parteizentrale in Flammen, sondern der Grundkonsens der zivilisierten Auseinandersetzung auf dem Spiel.</description>
+    </item>
+    <item>
+      <title>Brandstiftung im Hinterland: Moskaus Schattenkrieg erreicht die Provinz</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-30/brandstiftung-im-hinterland.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-30/brandstiftung-im-hinterland.html</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Sicherheit &amp; Verteidigung</category>
+      <description>Der versuchte Anschlag auf ein südbadisches Ingenieurbüro markiert den Übergang von der verdeckten Spionage zur physischen Zerstörung auf deutschem Boden. Moskaus Taktik, billig angeworbene Handlanger gegen zivile Rüstungszulieferer einzusetzen, trifft eine Bundesrepublik, deren Sicherheitsarchitektur noch immer im Modus behaglicher Friedenszeiten verharrt.</description>
+    </item>
+    <item>
+      <title>Das Ende des billigen Übergangs: Europas Abschied vom russischen Gas und die Nervosität der Märkte</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-30/das-ende-des-billigen-uebergangs.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-30/das-ende-des-billigen-uebergangs.html</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Wirtschaft</category>
+      <description>Der europäische Bann gegen russisches LNG markiert den fälligen Schlussstrich unter eine energiepolitische Illusion, die pragmatische Bequemlichkeit mit strategischer Versorgungssicherheit verwechselte. Doch der Abschied fällt in einen Moment globaler Nervosität, in dem kriegerische Konflikte im Nahen Osten und fragile Lieferketten die verbleibende Verwundbarkeit des Kontinents schonungslos offenlegen.</description>
+    </item>
+    <item>
+      <title>Verwundbare Giganten: Was der Diebstahl von Googles KI-Modellcode für die Tech-Branche bedeutet</title>
+      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-30/verwundbare-giganten.html</link>
+      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-30/verwundbare-giganten.html</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Technologie &amp; Digitales</category>
+      <description>Der Diebstahl von Quellcode modernster Gemini-Systeme entlarvt die Fragilität jener Konzerne, die sich als unerschütterliche Architekten unserer Zukunft inszenieren. Er markiert den Übergang von theoretischen Sicherheitsbedenken zu einem realen Verteilungskampf um das geistige Eigentum der künstlichen Intelligenz.</description>
+      <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Das Ende der Beitragsgarantie: Was das Altersvorsorgedepot für den Generationenvertrag bedeutet</title>
       <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-26/das-ende-der-beitragsgarantie.html</link>
@@ -303,47 +344,6 @@
       <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
       <category>Wissenschaft &amp; Medizin</category>
       <description>Die juristische Abwehrstrategie, globale Erwärmung als schicksalhafte und unzurechenbare Allgemeinverfügung zu behandeln, verliert im Angesicht präziser Zuordnungsforschung ihre Plausibilität. Wenn das Zivilrecht den Bogen vom rheinischen Braunkohlerevier zu den schmelzenden Gletschern der Kordilleren schlägt, wandelt sich die historische Arglosigkeit der Emittenten in ein handfestes Haftungsrisiko.</description>
-    </item>
-    <item>
-      <title>Das Tandem der Beharrung: Warum Schwesig mit Hubertus Heil auf den SPD-Vorsitz zielt</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-16/das-tandem-der-beharrung.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-16/das-tandem-der-beharrung.html</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Deutschland</category>
-      <description>Die Entscheidung Manuela Schwesigs, gemeinsam mit Hubertus Heil für die SPD-Spitze zu kandidieren, markiert keine programmatische Neuerfindung, sondern den kalkulierten Rückgriff auf ministerielle Routine. Indem sie den früheren Arbeitsminister als verlässlichen Sachwalter der Parteiseele an ihre Seite zieht, delegiert die Ministerpräsidentin das mühselige Alltagsgeschäft und sichert zugleich ihre eigene Vormachtstellung im Ringen um die künftige Ausrichtung.</description>
-    </item>
-    <item>
-      <title>Diplomatie hinter Stacheldraht: Der Rekord-Gefangenenaustausch und Trumps Druck auf Kiew</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-16/diplomatie-hinter-stacheldraht.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-16/diplomatie-hinter-stacheldraht.html</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Sicherheit &amp; Verteidigung</category>
-      <description>Der größte Gefangenenaustausch des Krieges ist kein Vorbote echter Versöhnung, sondern das greifbare Zwischenergebnis eines wachsenden amerikanischen Drucks auf beide Seiten. Während die US-Unterhändler sichtbare Erfolge vorweisen müssen, instrumentalisiert die Diplomatie humanitäre Gesten als Ersatz für eine tragfähige Friedensordnung.</description>
-    </item>
-    <item>
-      <title>Fluchtpunkt Georgia: Warum Volkswagens US-Offensive die deutsche Industrie spaltet</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-16/fluchtpunkt-georgia.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-16/fluchtpunkt-georgia.html</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Wirtschaft</category>
-      <description>Der geschlossene Beschluss für das erste US-Werk von Audi ist ökonomisch zwingend, bricht jedoch das unausgesprochene Gründungsversprechen der deutschen Autoindustrie. Während Volkswagen Milliarden jenseits des Atlantiks investiert, geraten die bedrohten Standorte in Zwickau, Emden und Hannover unter existentiellen Rechtfertigungsdruck.</description>
-      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/c/c5/Volkswagen-kassel-baunatal-270307.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Europas Griff nach den Sternen: Der ESA-Vorstoß für einen autonomen Zugang zum Weltall</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-16/europas-griff-nach-den-sternen.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-16/europas-griff-nach-den-sternen.html</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Wissenschaft &amp; Medizin</category>
-      <description>Europas plötzlicher Entschluss zu einem eigenständigen bemannten Raumfahrtprogramm ist weniger romantische Sehnsucht als späte geopolitische Notwehr gegen die drohende Bedeutungslosigkeit im Orbit. Wer im All dauerhaft nur Mitfahrgelegenheiten bucht, verliert am Ende nicht nur Souveränität, sondern auch die eigene industrielle Zukunft.</description>
-    </item>
-    <item>
-      <title>Aufstand der Bundesstaaten: Amerikas Justiz rüstet gegen das KI-Monopol</title>
-      <link>https://konstison.github.io/der-korrespondent/artikel/2026-12-16/aufstand-der-bundesstaaten.html</link>
-      <guid isPermaLink="true">https://konstison.github.io/der-korrespondent/artikel/2026-12-16/aufstand-der-bundesstaaten.html</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
-      <category>Technologie &amp; Digitales</category>
-      <description>Weil Washington in Regulierungsstarre verharrt, greifen die US-Bundesstaaten zur schärfsten Waffe des Common Law und stufen moderne KI-Modelle als gemeingefährliche Technologie ein. Damit verschiebt sich die Debatte von abstrakten Zukunftsszenarien auf die harte Realität juristischer Produkthaftung.</description>
     </item>
   </channel>
 </rss>
